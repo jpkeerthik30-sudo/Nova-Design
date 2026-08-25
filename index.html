@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NovaDesign — Master web design from scratch. Industry-led courses, live mentorship, and a portfolio that gets you hired. Join thousands of designers shaping the future of the web." />
+  <title>NovaDesign | Web Design Courses for the Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="nav-wrapper" id="site-header">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="#" class="nav-logo" aria-label="NovaDesign Home">
+        <span class="logo-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <polygon points="16,2 30,10 30,22 16,30 2,22 2,10" fill="none" stroke="url(#hexGrad)" stroke-width="2"/>
+            <circle cx="16" cy="16" r="5" fill="url(#hexGrad)"/>
+            <defs>
+              <linearGradient id="hexGrad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#a259ff"/>
+                <stop offset="100%" stop-color="#00d4ff"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">Nova<span class="logo-accent">Design</span></span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#courses" class="nav-link">Courses</a></li>
+        <li><a href="#why-nova" class="nav-link">Why Us</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#login" class="nav-link">Login</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#courses" class="btn btn-primary btn-sm" id="nav-cta">Explore Courses</a>
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-modal="true" hidden>
+      <ul class="mobile-nav-links" role="list">
+        <li><a href="#courses" class="mobile-nav-link">Courses</a></li>
+        <li><a href="#why-nova" class="mobile-nav-link">Why Us</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#login" class="mobile-nav-link">Login</a></li>
+        <li><a href="#courses" class="btn btn-primary mobile-cta">Explore Courses</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero-glow hero-glow--purple" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--cyan" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            Now Enrolling — Cohort 12
+          </div>
+
+          <h1 class="hero-heading" id="hero-heading">
+            Design Websites That<br />
+            <span class="gradient-text">Stop Scrollers</span><br />
+            in Their Tracks.
+          </h1>
+
+          <p class="hero-subtext">
+            Go from blank canvas to confident web designer in 12 weeks. Industry-led curriculum, live mentorship, and a portfolio that speaks for itself.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#courses" class="btn btn-primary" id="hero-primary-cta">Start Your Journey</a>
+            <a href="#why-nova" class="btn btn-ghost" id="hero-secondary-cta">
+              <span class="play-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7.5" stroke="currentColor"/><polygon points="6.5,5 11,8 6.5,11" fill="currentColor"/></svg>
+              </span>
+              See How It Works
+            </a>
+          </div>
+
+          <div class="hero-stats" role="list" aria-label="Key statistics">
+            <div class="stat-item" role="listitem">
+              <span class="stat-number">12<span class="stat-accent">K+</span></span>
+              <span class="stat-label">Graduates</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item" role="listitem">
+              <span class="stat-number">94<span class="stat-accent">%</span></span>
+              <span class="stat-label">Hired in 90 Days</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item" role="listitem">
+              <span class="stat-number">4.9<span class="stat-accent">★</span></span>
+              <span class="stat-label">Avg. Rating</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-image-frame">
+            <img
+              src="hero_design_workspace.jpg"
+              alt="Futuristic web design workspace with wireframe screens"
+              class="hero-img"
+              loading="eager"
+              width="640"
+              height="400"
+            />
+            <div class="float-card float-card--top">
+              <span class="float-card-icon">🎨</span>
+              <div>
+                <p class="float-card-title">Design System</p>
+                <p class="float-card-sub">Live Workshop — Today</p>
+              </div>
+            </div>
+            <div class="float-card float-card--bottom">
+              <span class="float-card-icon">⚡</span>
+              <div>
+                <p class="float-card-title">87 students online</p>
+                <p class="float-card-sub">Join the community</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== COURSES ===================== -->
+    <section class="section courses-section" id="courses" aria-labelledby="courses-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Curriculum</span>
+          <h2 class="section-title" id="courses-heading">Courses Built for<br /><span class="gradient-text">Real Designers</span></h2>
+          <p class="section-subtitle">Hands-on tracks that take you from visual thinking to production-ready design.</p>
+        </div>
+
+        <div class="courses-grid">
+          <article class="course-card" aria-labelledby="course-1-title">
+            <div class="course-card-top">
+              <div class="course-icon course-icon--purple" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="3" y="3" width="22" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M9 25h10M14 19v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <span class="course-badge course-badge--beginner">Beginner</span>
+            </div>
+            <h3 class="course-title" id="course-1-title">UI Fundamentals</h3>
+            <p class="course-desc">Master the visual grammar of the web — spacing, hierarchy, color theory, and layout grids from the ground up.</p>
+            <ul class="course-meta" role="list" aria-label="Course details">
+              <li><span class="meta-icon" aria-hidden="true">📅</span> 6 Weeks</li>
+              <li><span class="meta-icon" aria-hidden="true">🕐</span> 8 hrs/week</li>
+              <li><span class="meta-icon" aria-hidden="true">👤</span> Self-paced</li>
+            </ul>
+            <a href="#" class="btn btn-outline btn-block" id="course-1-cta">View Curriculum</a>
+          </article>
+
+          <article class="course-card course-card--featured" aria-labelledby="course-2-title">
+            <div class="course-featured-badge" aria-label="Most popular course">Most Popular</div>
+            <div class="course-card-top">
+              <div class="course-icon course-icon--cyan" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M7 14c0-3.866 3.134-7 7-7s7 3.134 7 7-3.134 7-7 7-7-3.134-7-7z" stroke="currentColor" stroke-width="1.8"/><path d="M14 10v4l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M3 14h2M23 14h2M14 3v2M14 23v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </div>
+              <span class="course-badge course-badge--intermediate">Intermediate</span>
+            </div>
+            <h3 class="course-title" id="course-2-title">UX &amp; Interaction Design</h3>
+            <p class="course-desc">Go beyond aesthetics. Map user flows, prototype interactions, and validate ideas with real user feedback loops.</p>
+            <ul class="course-meta" role="list" aria-label="Course details">
+              <li><span class="meta-icon" aria-hidden="true">📅</span> 10 Weeks</li>
+              <li><span class="meta-icon" aria-hidden="true">🕐</span> 12 hrs/week</li>
+              <li><span class="meta-icon" aria-hidden="true">🎓</span> Mentored</li>
+            </ul>
+            <a href="#" class="btn btn-primary btn-block" id="course-2-cta">View Curriculum</a>
+          </article>
+
+          <article class="course-card" aria-labelledby="course-3-title">
+            <div class="course-card-top">
+              <div class="course-icon course-icon--purple" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M8 8l4 4-4 4M14 16h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="3" y="3" width="22" height="22" rx="4" stroke="currentColor" stroke-width="1.8"/></svg>
+              </div>
+              <span class="course-badge course-badge--advanced">Advanced</span>
+            </div>
+            <h3 class="course-title" id="course-3-title">Design-to-Code</h3>
+            <p class="course-desc">Bridge the gap between Figma and browser. Build pixel-perfect interfaces using HTML, CSS, and design tokens.</p>
+            <ul class="course-meta" role="list" aria-label="Course details">
+              <li><span class="meta-icon" aria-hidden="true">📅</span> 8 Weeks</li>
+              <li><span class="meta-icon" aria-hidden="true">🕐</span> 10 hrs/week</li>
+              <li><span class="meta-icon" aria-hidden="true">💻</span> Project-based</li>
+            </ul>
+            <a href="#" class="btn btn-outline btn-block" id="course-3-cta">View Curriculum</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY NOVA ===================== -->
+    <section class="section why-section" id="why-nova" aria-labelledby="why-heading">
+      <div class="why-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Why Choose Us</span>
+          <h2 class="section-title" id="why-heading">The Nova<br /><span class="gradient-text">Difference</span></h2>
+          <p class="section-subtitle">We built our curriculum around what employers actually need — not what sounds good on a brochure.</p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card" id="why-1">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M16 4l3.09 6.26L26 11.27l-5 4.87L22.18 23 16 19.77 9.82 23 11 16.14 6 11.27l6.91-1.01L16 4z" stroke="url(#g1)" stroke-width="1.8" fill="none"/><defs><linearGradient id="g1" x1="6" y1="4" x2="26" y2="23"><stop stop-color="#a259ff"/><stop offset="1" stop-color="#00d4ff"/></linearGradient></defs></svg>
+            </div>
+            <h3 class="why-title">Industry Mentors</h3>
+            <p class="why-desc">Learn directly from senior designers at companies like Google, Airbnb, and Shopify — not just course content.</p>
+          </div>
+
+          <div class="why-card" id="why-2">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="6" width="24" height="18" rx="3" stroke="url(#g2)" stroke-width="1.8"/><path d="M10 16l4 4 8-8" stroke="url(#g2)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="g2" x1="4" y1="6" x2="28" y2="24"><stop stop-color="#a259ff"/><stop offset="1" stop-color="#00d4ff"/></linearGradient></defs></svg>
+            </div>
+            <h3 class="why-title">Project-Driven Learning</h3>
+            <p class="why-desc">Every module ends with a real deliverable. Graduate with 5+ portfolio pieces ready to show in interviews.</p>
+          </div>
+
+          <div class="why-card" id="why-3">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="12" stroke="url(#g3)" stroke-width="1.8"/><path d="M16 10v6l4 4" stroke="url(#g3)" stroke-width="1.8" stroke-linecap="round"/><defs><linearGradient id="g3" x1="4" y1="4" x2="28" y2="28"><stop stop-color="#a259ff"/><stop offset="1" stop-color="#00d4ff"/></linearGradient></defs></svg>
+            </div>
+            <h3 class="why-title">Lifetime Access</h3>
+            <p class="why-desc">Design evolves fast. Your course access never expires — revisit lessons, updated materials, and new modules anytime.</p>
+          </div>
+
+          <div class="why-card" id="why-4">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M8 16c0-4.418 3.582-8 8-8s8 3.582 8 8M4 28c0-4 5-6 12-6s12 2 12 6" stroke="url(#g4)" stroke-width="1.8" stroke-linecap="round"/><defs><linearGradient id="g4" x1="4" y1="8" x2="28" y2="28"><stop stop-color="#a259ff"/><stop offset="1" stop-color="#00d4ff"/></linearGradient></defs></svg>
+            </div>
+            <h3 class="why-title">Career Support</h3>
+            <p class="why-desc">Resume reviews, portfolio critiques, mock interviews, and access to our exclusive hiring partner network.</p>
+          </div>
+
+          <div class="why-card" id="why-5">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M6 10h20M6 16h14M6 22h9" stroke="url(#g5)" stroke-width="1.8" stroke-linecap="round"/><defs><linearGradient id="g5" x1="6" y1="10" x2="26" y2="22"><stop stop-color="#a259ff"/><stop offset="1" stop-color="#00d4ff"/></linearGradient></defs></svg>
+            </div>
+            <h3 class="why-title">Structured Curriculum</h3>
+            <p class="why-desc">A clear 12-week roadmap designed with learning scientists to take you from zero to portfolio-ready.</p>
+          </div>
+
+          <div class="why-card" id="why-6">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M16 4C9.373 4 4 9.373 4 16s5.373 12 12 12 12-5.373 12-12S22.627 4 16 4z" stroke="url(#g6)" stroke-width="1.8"/><path d="M12 12c0-2.21 1.79-4 4-4s4 1.79 4 4-1.79 4-4 4v4" stroke="url(#g6)" stroke-width="1.8" stroke-linecap="round"/><circle cx="16" cy="24" r="1" fill="url(#g6)"/><defs><linearGradient id="g6" x1="4" y1="4" x2="28" y2="28"><stop stop-color="#a259ff"/><stop offset="1" stop-color="#00d4ff"/></linearGradient></defs></svg>
+            </div>
+            <h3 class="why-title">24/7 Community</h3>
+            <p class="why-desc">Join 12,000+ designers in our Discord community. Get feedback, find collaborators, and never feel stuck alone.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-inner">
+        <div class="about-content">
+          <span class="section-tag">Our Story</span>
+          <h2 class="section-title about-title" id="about-heading">We Built the School<br /><span class="gradient-text">We Wish We Had</span></h2>
+          <p class="about-text">
+            NovaDesign was founded in 2019 by a team of ex-agency designers tired of watching talented people hit a wall because formal education didn't teach the real craft. We started with 40 students in a rented co-working space. Now we're a global community of over 12,000 graduates.
+          </p>
+          <p class="about-text">
+            Everything we build — from curriculum to mentorship — is guided by one question: <em>Does this actually help someone get hired?</em>
+          </p>
+          <div class="about-stats">
+            <div class="about-stat">
+              <span class="about-stat-num gradient-text">2019</span>
+              <span class="about-stat-label">Founded</span>
+            </div>
+            <div class="about-stat">
+              <span class="about-stat-num gradient-text">40+</span>
+              <span class="about-stat-label">Mentors Worldwide</span>
+            </div>
+            <div class="about-stat">
+              <span class="about-stat-num gradient-text">18</span>
+              <span class="about-stat-label">Countries Reached</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual" aria-hidden="true">
+          <div class="about-card-stack">
+            <div class="about-quote-card">
+              <p class="quote-text">"NovaDesign didn't just teach me design — it taught me how to think like a designer."</p>
+              <div class="quote-author">
+                <div class="quote-avatar" aria-hidden="true">A</div>
+                <div>
+                  <p class="quote-name">Amara O.</p>
+                  <p class="quote-role">Product Designer @ Meta</p>
+                </div>
+              </div>
+            </div>
+            <div class="about-quote-card about-quote-card--secondary">
+              <p class="quote-text">"My portfolio went from zero to landing a $90k offer within 2 months of graduating."</p>
+              <div class="quote-author">
+                <div class="quote-avatar quote-avatar--cyan" aria-hidden="true">J</div>
+                <div>
+                  <p class="quote-name">James K.</p>
+                  <p class="quote-role">UI Designer @ Spotify</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LOGIN ===================== -->
+    <section class="section login-section" id="login" aria-labelledby="login-heading">
+      <div class="login-glow" aria-hidden="true"></div>
+      <div class="container login-container">
+
+        <div class="login-info">
+          <span class="section-tag">Student Portal</span>
+          <h2 class="section-title login-title" id="login-heading">Welcome<br /><span class="gradient-text">Back.</span></h2>
+          <p class="login-tagline">Pick up right where you left off. Your progress, projects, and community are waiting.</p>
+          <ul class="login-perks" role="list">
+            <li><span class="perk-icon" aria-hidden="true">✦</span> Resume any course instantly</li>
+            <li><span class="perk-icon" aria-hidden="true">✦</span> Message your mentor</li>
+            <li><span class="perk-icon" aria-hidden="true">✦</span> Access live session recordings</li>
+            <li><span class="perk-icon" aria-hidden="true">✦</span> Share portfolio for review</li>
+          </ul>
+        </div>
+
+        <div class="login-card" role="region" aria-labelledby="login-form-title">
+          <h3 class="login-card-title" id="login-form-title">Sign In to NovaDesign</h3>
+
+          <div class="demo-notice" role="alert" aria-live="polite">
+            <span aria-hidden="true">ℹ️</span>
+            <span><strong>Demo Mode</strong> — Frontend only. <span class="demo-api-note">Connect your auth API here.</span></span>
+          </div>
+
+          <form class="login-form" id="login-form" novalidate aria-label="Student login form">
+
+            <div class="form-group">
+              <label for="username" class="form-label">Username or Email</label>
+              <div class="input-wrapper">
+                <span class="input-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="6" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M3 16c0-3.314 2.686-6 6-6s6 2.686 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </span>
+                <input
+                  type="text"
+                  id="username"
+                  name="username"
+                  class="form-input"
+                  placeholder="you@example.com"
+                  autocomplete="username"
+                  aria-required="true"
+                  aria-describedby="username-hint"
+                />
+              </div>
+              <span class="input-hint" id="username-hint">Enter your registered email or username.</span>
+            </div>
+
+            <div class="form-group">
+              <div class="label-row">
+                <label for="password" class="form-label">Password</label>
+                <a href="#" class="forgot-link" id="forgot-password-link" aria-label="Forgot your password?">Forgot password?</a>
+              </div>
+              <div class="input-wrapper">
+                <span class="input-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="3" y="8" width="12" height="9" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M6 8V6a3 3 0 016 0v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </span>
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  class="form-input"
+                  placeholder="&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;"
+                  autocomplete="current-password"
+                  aria-required="true"
+                  aria-describedby="password-hint"
+                />
+                <button
+                  type="button"
+                  class="toggle-password"
+                  id="toggle-password-btn"
+                  aria-label="Show password"
+                  aria-controls="password"
+                  aria-pressed="false"
+                >
+                  <svg class="eye-icon eye-open" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M1 9s3-6 8-6 8 6 8 6-3 6-8 6-8-6-8-6z" stroke="currentColor" stroke-width="1.5"/><circle cx="9" cy="9" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+                  <svg class="eye-icon eye-closed" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true" style="display:none"><path d="M1 1l16 16M7.5 7.5A2.5 2.5 0 0011.5 11.5M5 5.5C3 7 1 9 1 9s3 6 8 6c1.4 0 2.7-.4 3.8-1M13.5 11.5C15 10 17 9 17 9s-3-6-8-6c-.9 0-1.8.2-2.6.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+              <span class="input-hint" id="password-hint">Must be at least 8 characters.</span>
+            </div>
+
+            <div class="form-row">
+              <label class="checkbox-label" for="remember-me">
+                <input type="checkbox" id="remember-me" name="remember" class="checkbox-input" />
+                <span class="checkbox-custom" aria-hidden="true"></span>
+                Remember me for 30 days
+              </label>
+            </div>
+
+            <div class="form-status" id="form-status" role="alert" aria-live="assertive" aria-atomic="true"></div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-login" id="login-submit-btn">
+              <span class="btn-text">Log In</span>
+              <span class="btn-loader" aria-hidden="true"></span>
+            </button>
+
+            <div class="form-divider" aria-hidden="true"><span>or</span></div>
+
+            <a href="#courses" class="btn btn-ghost btn-block" id="create-account-btn" role="button">Create Free Account</a>
+
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo footer-logo" aria-label="NovaDesign Home">
+          <span class="logo-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><polygon points="16,2 30,10 30,22 16,30 2,22 2,10" fill="none" stroke="url(#hexGrad2)" stroke-width="2"/><circle cx="16" cy="16" r="5" fill="url(#hexGrad2)"/><defs><linearGradient id="hexGrad2" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#a259ff"/><stop offset="100%" stop-color="#00d4ff"/></linearGradient></defs></svg>
+          </span>
+          <span class="logo-text">Nova<span class="logo-accent">Design</span></span>
+        </a>
+        <p class="footer-tagline">Shaping the next generation of web designers.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-col">
+          <h4 class="footer-col-title">Learn</h4>
+          <ul role="list">
+            <li><a href="#courses">All Courses</a></li>
+            <li><a href="#why-nova">Why Nova</a></li>
+            <li><a href="#">Mentorship</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Company</h4>
+          <ul role="list">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Support</h4>
+          <ul role="list">
+            <li><a href="#login">Student Login</a></li>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="footer-copy">&copy; 2026 NovaDesign Inc. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ── Sticky nav scroll effect
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('nav-scrolled', window.scrollY > 60);
+    }, { passive: true });
+
+    // ── Hamburger / mobile menu
+    const hamburger = document.getElementById('hamburger-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileLinks = document.querySelectorAll('.mobile-nav-link, .mobile-cta');
+
+    function openMenu() {
+      mobileMenu.hidden = false;
+      hamburger.setAttribute('aria-expanded', 'true');
+      hamburger.classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeMenu() {
+      mobileMenu.hidden = true;
+      hamburger.setAttribute('aria-expanded', 'false');
+      hamburger.classList.remove('is-open');
+      document.body.style.overflow = '';
+    }
+    hamburger.addEventListener('click', () => mobileMenu.hidden ? openMenu() : closeMenu());
+    mobileLinks.forEach(link => link.addEventListener('click', closeMenu));
+
+    // ── Show/hide password
+    const toggleBtn = document.getElementById('toggle-password-btn');
+    const passwordInput = document.getElementById('password');
+    const eyeOpen = toggleBtn.querySelector('.eye-open');
+    const eyeClosed = toggleBtn.querySelector('.eye-closed');
+
+    toggleBtn.addEventListener('click', () => {
+      const isPassword = passwordInput.type === 'password';
+      passwordInput.type = isPassword ? 'text' : 'password';
+      eyeOpen.style.display = isPassword ? 'none' : 'block';
+      eyeClosed.style.display = isPassword ? 'block' : 'none';
+      toggleBtn.setAttribute('aria-label', isPassword ? 'Hide password' : 'Show password');
+      toggleBtn.setAttribute('aria-pressed', String(isPassword));
+    });
+
+    // ── Forgot password placeholder
+    document.getElementById('forgot-password-link').addEventListener('click', (e) => {
+      e.preventDefault();
+      const status = document.getElementById('form-status');
+      status.className = 'form-status form-status--info';
+      status.textContent = 'Password reset is not available in demo mode. Connect your auth API to enable this.';
+    });
+
+    // ── Login form demo handler
+    const loginForm = document.getElementById('login-form');
+    const formStatus = document.getElementById('form-status');
+    const loginBtn = document.getElementById('login-submit-btn');
+
+    loginForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const username = document.getElementById('username').value.trim();
+      const password = document.getElementById('password').value;
+
+      formStatus.className = 'form-status';
+      formStatus.textContent = '';
+
+      if (!username) {
+        formStatus.className = 'form-status form-status--error';
+        formStatus.textContent = 'Please enter your username or email.';
+        document.getElementById('username').focus();
+        return;
+      }
+      if (password.length < 8) {
+        formStatus.className = 'form-status form-status--error';
+        formStatus.textContent = 'Password must be at least 8 characters.';
+        document.getElementById('password').focus();
+        return;
+      }
+
+      loginBtn.classList.add('is-loading');
+      loginBtn.disabled = true;
+
+      setTimeout(() => {
+        loginBtn.classList.remove('is-loading');
+        loginBtn.disabled = false;
+        formStatus.className = 'form-status form-status--demo';
+        formStatus.innerHTML = '<strong>API Not Connected</strong> — In production, this POSTs to your auth endpoint (Firebase Auth, JWT, etc.). Replace this handler with your API call.';
+      }, 1200);
+    });
+
+    // ── Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const top = target.getBoundingClientRect().top + window.scrollY - 80;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+
+    // ── Reveal on scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.course-card, .why-card, .about-quote-card, .login-card').forEach(el => {
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
